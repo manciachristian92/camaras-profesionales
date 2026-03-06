@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Cámaras Profesionales</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:black;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+section{
+padding:40px;
+max-width:1100px;
+margin:auto;
+}
+
+.productos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 0 6px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.tienda{
+background:white;
+padding:20px;
+margin:10px 0;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+.reseña{
+background:white;
+padding:15px;
+margin:10px 0;
+border-left:5px solid gold;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+padding:10px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Guía de Cámaras Profesionales 📷</h1>
+<p>Encuentra cámaras, accesorios y dónde comprarlos</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#sobre">Sobre Nosotros</a>
+<a href="#productos">Productos</a>
+<a href="#buscar">Buscar</a>
+<a href="#tiendas">Tiendas</a>
+<a href="#reseñas">Reseñas</a>
+<a href="#reportes">Reportes</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+<h2>Inicio</h2>
+<p>
+Bienvenido a mi página dedicada a cámaras profesionales. Aquí podrás encontrar información sobre cámaras, accesorios y tiendas donde comprarlas.
+</p>
+</section>
+
+<section id="sobre">
+<h2>Sobre Nosotros</h2>
+<p>
+Mi nombre es Christian y creé esta página para ayudar a fotógrafos y creadores de contenido a encontrar cámaras profesionales y accesorios como bolsos o mochilas para transportar su equipo.
+</p>
+</section>
+
+<section id="productos">
+
+<h2>Productos</h2>
+
+<div class="productos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32">
+<h3>Canon EOS R6</h3>
+<p>Cámara profesional para fotografía y video.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1510127034890-ba27508e9f1c">
+<h3>Sony A7 IV</h3>
+<p>Excelente para creadores de contenido.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd">
+<h3>Nikon Z6 II</h3>
+<p>Gran calidad de imagen.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511497584788-876760111969">
+<h3>Bolso para Cámara</h3>
+<p>Bolso protector para transportar cámaras.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a">
+<h3>Mochila Fotográfica</h3>
+<p>Mochila profesional para equipo fotográfico.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="buscar">
+
+<h2>Buscar producto 🔎</h2>
+
+<input type="text" id="buscador" placeholder="Buscar cámara o bolso">
+
+<button onclick="buscar()">Buscar</button>
+
+<p id="resultado"></p>
+
+</section>
+
+<section id="tiendas">
+
+<h2>Tiendas donde comprar 🏪</h2>
+
+<div class="tienda">
+<h3>Tienda Fotográfica Pro</h3>
+<p>Especialistas en cámaras profesionales y accesorios.</p>
+</div>
+
+<div class="tienda">
+<h3>Foto Mundo</h3>
+<p>Venta de cámaras, lentes y mochilas fotográficas.</p>
+</div>
+
+<div class="tienda">
+<h3>Camera Store</h3>
+<p>Tienda con variedad de marcas profesionales.</p>
+</div>
+
+</section>
+
+<section id="reseñas">
+
+<h2>Reseñas de usuarios ⭐</h2>
+
+<div class="reseña">
+<p><b>Juan:</b> Excelente página para encontrar cámaras profesionales.</p>
+</div>
+
+<div class="reseña">
+<p><b>María:</b> Me ayudó a encontrar una buena mochila para mi cámara.</p>
+</div>
+
+<div class="reseña">
+<p><b>Carlos:</b> Muy útil para comparar equipos fotográficos.</p>
+</div>
+
+</section>
+
+<section id="reportes">
+
+<h2>Reportes o sugerencias 📝</h2>
+
+<form>
+
+<input type="text" placeholder="Tu nombre">
+
+<input type="email" placeholder="Tu correo">
+
+<textarea rows="5" placeholder="Escribe tu reporte o sugerencia"></textarea>
+
+<button>Enviar</button>
+
+</form>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>📞 Teléfono: <b>7536-5201</b></p>
+
+</section>
+
+<footer>
+<p>© 2026 Guía de Cámaras Profesionales</p>
+</footer>
+
+<script>
+
+function buscar(){
+
+let texto=document.getElementById("buscador").value.toLowerCase()
+
+let resultado=""
+
+if(texto.includes("canon")){
+resultado="Resultado: Canon EOS R6"
+}
+
+else if(texto.includes("sony")){
+resultado="Resultado: Sony A7 IV"
+}
+
+else if(texto.includes("nikon")){
+resultado="Resultado: Nikon Z6 II"
+}
+
+else if(texto.includes("bolso") || texto.includes("mochila")){
+resultado="Resultado: Bolso o mochila para cámara"
+}
+
+else{
+resultado="No se encontraron resultados"
+}
+
+document.getElementById("resultado").innerText=resultado
+
+}
+
+</script>
+
+</body>
+</html>
